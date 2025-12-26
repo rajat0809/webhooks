@@ -1,0 +1,1 @@
+const express=require('express'),app=express();app.use(require('cors')({origin:'http://localhost:4200'}),express.json());app.get('/api/payments',(_,res)=>res.json([{qrCode:'QR001',amount:1500,status:'SUCCESS'},{qrCode:'QR002',amount:750,status:'PENDING'}]));app.listen(3000);
